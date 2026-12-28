@@ -3,7 +3,7 @@ loaderVersion="[4,]"
 license="All Rights Reserved"
 issueTrackerURL="https://github.com/PaZCraft/zingsbirdzing/issues"
 [[mods]]
-modId="zingsbirdzing"
+modId="zings_birdzing"
 version="1.10.0"
 displayName="ZiNG's Birdzing"
 displayURL="https://www.curseforge.com/minecraft/mc-mods/zings-birdzing"
